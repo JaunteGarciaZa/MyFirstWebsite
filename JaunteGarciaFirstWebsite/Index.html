@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>This is the title of the page</title>
+</head>
+<body>
+  <header class="flex items-center justify-between p-6 bg-slate-900 text-white sticky top-0 z-50">
+      <div class = "flex gap-2 items-center">
+        <h2 class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold">JG</h2>
+      </div>
+      
+          <nav class="hidden md:block">
+            <ul class="flex gap-8 font-medium">  
+              <li>
+                <a href="#" class="hover:text-blue-300 transition-colors transition-transform transform hover:scale-105">Home</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-blue-300 transition-colors transition-transform transform hover:scale-105">About</a>
+              </li>
+              <li>
+                <a href="#" class="hover:text-blue-300  transition-colors transition-transform transform hover:scale-105">Contact us</a>
+              </li>
+            </ul>
+          </nav>
+
+          <button id= "login" type="button" class=" bg-blue-500 p-3 rounded-full hover:bg-blue-800 transition-colors hover:opacity-50 font-semibold px-4"> Login</button>
+      
+  </header>
+  <main>
+    <section class = "hero p-10 bg-amber-50 text-center">
+      <h1 class="hover:text-blue-300 transition-colors text-3xl font-bold m-4">Welcome to our website</h1>
+      <p class="text-medium m-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel sapien eget nunc efficitur bibendum. Sed at ligula a enim efficitur commodo.</p>
+      <button id="get-started" class="bg-blue-500 text-white py-2 px-4 rounded-full hover:bg-blue-800 transition-colors">Get Started</button>
+    </section>
+    <section class="p-10 bg-slate-900 text-white text-center">
+      <h2 class="text-2xl font-bold hover:text-blue-300 transition-colors ">Our services</h2>
+      <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
+        <div class="bg-slate-800  rounded-lg hover:bg-slate-700 transition-colors overflow-hidden border-2 border-slate-700 hover:rotate-2 transition-transform ease-in-out max-w-sm mx-auto">
+          <h3 class="text-xl font-bold mb-4 text-white bg-blue-500 flex items-center justify-center">This is a service</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel sapien eget nunc efficitur bibendum.</p>
+          <button class="bg-blue-500 text-white py-2 px-4 rounded-full hover:bg-blue-800 transition-colors m-4">Learn More</button>
+        </div>
+        <div class ="bg-slate-800  rounded-lg hover:bg-slate-700 transition-colors overflow-hidden border-2 border-slate-700 hover:rotate-2 transition-transform ease-in-out max-w-sm mx-auto">
+          <h3 class="text-xl font-bold mb-4 text-white bg-blue-500  flex items-center justify-center">This is a service</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel sapien eget nunc efficitur bibendum.</p>
+          <button class="bg-blue-500 text-white py-2 px-4 rounded-full hover:bg-blue-800 transition-colors m-4">Learn More</button>
+        </div>
+        <div class="bg-slate-800  rounded-lg hover:bg-slate-700 transition-colors overflow-hidden border-2 border-slate-700 hover:rotate-2 transition-transform ease-in-out max-w-sm mx-auto">
+          <h3 class="text-xl font-bold mb-4 text-white bg-blue-500  flex items-center justify-center ">This is a service</h3>
+          <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel sapien eget nunc efficitur bibendum.</p>
+          <button id="learn-more" type="button" class="bg-blue-500 text-white py-2 px-4 rounded-full hover:bg-blue-800 transition-colors m-4">Learn More</button>
+        </div>
+      </div>
+    </section>
+    <section class="p-10 bg-amber-50 text-center">
+      <article>
+        <h2 class="text-2xl font-bold mb-4">Latest Blog Post</h2>
+        <div class="flex flex-col items-center  rounded-lg p-6  transition-colors border-2 border-slate-700  max-w-50% mx-auto">
+          <h3 class="text-xl font-bold mb-4 text-left">This is the title of the blog post</h3>
+        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel sapien eget nunc efficitur bibendum. Sed at ligula a enim efficitur commodo.</p>
+        </div>
+        
+        <button id="read-more" type="button" class="bg-blue-500 text-white py-2 px-4 rounded-full hover:bg-blue-800 transition-colors m-4">Read More</button>
+      </article>
+
+    </section>
+    <section class="p-10 bg-slate-900 text-white text-center">
+      <h2 class="text-2xl font-bold mb-4 ">Contact us</h2>
+      <form class="flex flex-col items-center gap-4 ">
+        <div class="flex flex-col md:flex-row gap-4">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" required class="max-w-md mx-auto">
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" required class="max-w-md mx-auto">
+        </div>
+        <label for="message">Message:</label>
+        <textarea id="message" name="message" required class="w-full max-w-md mx-auto h-32"></textarea>
+        <br>
+        <button id="send" type="submit" class="bg-blue-500 text-white py-2 px-4 rounded-full hover:bg-blue-800 transition-colors m-4">send</button>
+      </form>
+    </section>
+  </main>
+  <footer> 
+    <section class="flex items-center justify-between p-6 bg-slate-900 text-white">
+     <div class = "flex gap-2 items-center">
+        <h2 class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold">JG</h2>
+      </div>
+      <div class = "flex gap-4">
+        <a href="#" class="hover:text-blue-500">Facebook</a>
+        <a href="#" class="hover:text-blue-500">Twitter</a>
+        <a href="#" class="hover:text-blue-500">Instagram</a>
+      </div>
+    </section> 
+  </footer> 
+</body>
+<script src = "https://cdn.tailwindcss.com"> </script>
+</html>
