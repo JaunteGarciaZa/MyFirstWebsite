@@ -3,7 +3,9 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>This is the title of the page</title>
+  <title>Jaunte Kelvin Garcia · My first website</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='16' fill='%233b82f6'/><text x='16' y='21' font-size='13' text-anchor='middle' fill='white' font-family='sans-serif' font-weight='700'>JG</text></svg>">
+  <meta name="description" content="The first website Jaunte Kelvin Garcia built: a landing page in HTML, Tailwind CSS and JavaScript.">
 </head>
 <body>
   <header class="flex items-center justify-between p-6 bg-slate-900 text-white sticky top-0 z-50">
@@ -14,13 +16,13 @@
           <nav class="hidden md:block">
             <ul class="flex gap-8 font-medium">  
               <li>
-                <a href="#" class="hover:text-blue-300 transition-colors transition-transform transform hover:scale-105">Home</a>
+                <a href="#top" class="hover:text-blue-300 transition-colors transition-transform transform hover:scale-105">Home</a>
               </li>
               <li>
-                <a href="#" class="hover:text-blue-300 transition-colors transition-transform transform hover:scale-105">About</a>
+                <a href="#learning" class="hover:text-blue-300 transition-colors transition-transform transform hover:scale-105">About</a>
               </li>
               <li>
-                <a href="#" class="hover:text-blue-300  transition-colors transition-transform transform hover:scale-105">Contact us</a>
+                <a href="#contact" class="hover:text-blue-300  transition-colors transition-transform transform hover:scale-105">Contact</a>
               </li>
             </ul>
           </nav>
@@ -29,43 +31,44 @@
       
   </header>
   <main>
-    <section class = "hero p-10 bg-amber-50 text-center">
-      <h1 class="hover:text-blue-300 transition-colors text-3xl font-bold m-4">Welcome to our website</h1>
-      <p class="text-medium m-4">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel sapien eget nunc efficitur bibendum. Sed at ligula a enim efficitur commodo.</p>
-      <button id="get-started" class="bg-blue-500 text-white py-2 px-4 rounded-full hover:bg-blue-800 transition-colors">Get Started</button>
+    <section id="top" class = "hero p-10 bg-amber-50 text-center">
+      <h1 class="hover:text-blue-300 transition-colors text-3xl font-bold m-4">Sawubona, I’m Jaunte</h1>
+      <p class="text-medium m-4">A developer in training from Johannesburg, South Africa. This is the first website I ever built: HTML, Tailwind CSS and a little JavaScript.</p>
+      <a id="get-started" href="https://jauntegarciaza.github.io/" class="inline-block bg-blue-500 text-white py-2 px-4 rounded-full hover:bg-blue-800 transition-colors">See what I build now</a>
     </section>
-<section class="p-10 bg-slate-900 text-white text-center">
-  <h2 class="text-2xl font-bold hover:text-blue-300 transition-colors">Our services</h2>
+<section id="learning" class="p-10 bg-slate-900 text-white text-center">
+  <h2 class="text-2xl font-bold hover:text-blue-300 transition-colors">What I’m learning</h2>
   <div id="services-container" class="grid grid-cols-1 md:grid-cols-3 gap-6 mt-6">
      
   </div>
 </section>
     <section class="p-10 bg-amber-50 text-center">
       <article>
-        <h2 class="text-2xl font-bold mb-4">Latest Blog Post</h2>
+        <h2 class="text-2xl font-bold mb-4">Latest note</h2>
         <div class="flex flex-col items-center  rounded-lg p-6  transition-colors border-2 border-slate-700  max-w-50% mx-auto">
-          <h3 class="text-xl font-bold mb-4 text-left">This is the title of the blog post</h3>
-        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Donec vel sapien eget nunc efficitur bibendum. Sed at ligula a enim efficitur commodo.</p>
+          <h3 class="text-xl font-bold mb-4 text-left">From this page to WIOS</h3>
+        <p>A few months after this page, I started WIOS: a multi-tenant learning platform, the analytics service behind it, and an AI dev crew that helps build both.</p>
         </div>
         
-        <button id="read-more" type="button" class="bg-blue-500 text-white py-2 px-4 rounded-full hover:bg-blue-800 transition-colors m-4">Read More</button>
+        <a id="read-more" href="https://jauntegarciaza.github.io/#wios" class="inline-block bg-blue-500 text-white py-2 px-4 rounded-full hover:bg-blue-800 transition-colors m-4">Read More</a>
       </article>
 
     </section>
-    <section class="p-10 bg-slate-900 text-white text-center">
-      <h2 class="text-2xl font-bold mb-4 ">Contact us</h2>
-      <form class="flex flex-col items-center gap-4 ">
+    <section id="contact" class="p-10 bg-slate-900 text-white text-center">
+      <h2 class="text-2xl font-bold mb-4 ">Say hello</h2>
+      <form id="contact-form" class="flex flex-col items-center gap-4 ">
         <div class="flex flex-col md:flex-row gap-4">
         <label for="name">Name:</label>
-        <input type="text" id="name" name="name" required class="max-w-md mx-auto">
+        <input type="text" id="name" name="name" required class="max-w-md mx-auto text-slate-900 rounded px-2">
         <label for="email">Email:</label>
-        <input type="email" id="email" name="email" required class="max-w-md mx-auto">
+        <input type="email" id="email" name="email" required class="max-w-md mx-auto text-slate-900 rounded px-2">
         </div>
         <label for="message">Message:</label>
-        <textarea id="message" name="message" required class="w-full max-w-md mx-auto h-32"></textarea>
+        <textarea id="message" name="message" required class="w-full max-w-md mx-auto h-32 text-slate-900 rounded px-2"></textarea>
         <br>
-        <button id="send" type="submit" class="bg-blue-500 text-white py-2 px-4 rounded-full hover:bg-blue-800 transition-colors m-4">send</button>
+        <button id="send" type="submit" class="bg-blue-500 text-white py-2 px-4 rounded-full hover:bg-blue-800 transition-colors m-4">Send</button>
       </form>
+      <p id="form-note" class="text-slate-300" hidden></p>
     </section>
   </main>
   <footer> 
@@ -74,9 +77,8 @@
         <h2 class="w-10 h-10 bg-blue-500 rounded-full flex items-center justify-center text-white font-bold logo-text"></h2>
       </div>
       <div class = "flex gap-4">
-        <a href="#" class="hover:text-blue-500">Facebook</a>
-        <a href="#" class="hover:text-blue-500">Twitter</a>
-        <a href="#" class="hover:text-blue-500">Instagram</a>
+        <a href="https://github.com/JaunteGarciaZa" class="hover:text-blue-500">GitHub</a>
+        <a href="https://jauntegarciaza.github.io/" class="hover:text-blue-500">Portfolio</a>
       </div>
     </section> 
   </footer> 
