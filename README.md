@@ -1,47 +1,35 @@
-# Project Name: Landing Page Template
+# My First Website
 
-This project is a clean, semantic **HTML5 Landing Page** boilerplate. It features a standard website structure including a navigation header, hero section, services grid, blog highlight, and a functional contact form.
+The first website I built: a landing page made with semantic HTML5, Tailwind CSS and a little JavaScript. It's where the web side of my work started.
 
----
+## What's in it
 
-## ## Features
+- **Semantic page structure:** a header with navigation and a login button, a hero with a call to action, a services section, a blog highlight, a contact form and a footer.
+- **Cards rendered from data:** the service cards aren't written by hand in the HTML. `Global.js` holds them as an array of objects (title, description, price, stock) and renders them with `map()`. An out-of-stock item gets a disabled "Out of Stock" button instead of "Buy Now".
+- **Small interactions:** the brand name is set from one variable, the login button toggles between "Login" and "Logout", and cards tilt on hover.
+- **A validated contact form:** name, email and message fields use native HTML5 validation (`required`, `type="email"`).
+- **Styled with Tailwind:** utility classes and hover transitions, loaded from the Tailwind CDN.
 
-* **Responsive Header:** Includes a logo placeholder, navigation links, and a login action button.
-* **Hero Section:** A high-impact introductory area with a call-to-action (CTA).
-* **Services Panel:** A flexible grid layout showcasing different service cards.
-* **Blog Section:** An article-based layout for featuring the latest content.
-* **Contact Form:** A complete form with name, email, and message fields, including HTML5 validation.
-* **Social Footer:** Social media links and secondary branding.
+## Run it
 
----
+There's no build step. Open `JaunteGarciaFirstWebsite/Index.html` in a browser.
 
-## ## File Structure
+## Files
 
-* `index.html` - The main structure of the landing page.
-* *(Optional)* `style.css` - Recommended for adding custom styling (currently uses browser defaults).
-* *(Optional)* `script.js` - Recommended for handling form submissions or button clicks.
+```
+JaunteGarciaFirstWebsite/
+  Index.html              the page
+  src/scripts/Global.js   brand name, login toggle and the service cards
+```
 
----
+## Built with
 
-## ## How to Use
+HTML5 · Tailwind CSS · JavaScript
 
-1.  **Clone or Copy:** Copy the HTML code into a file named `index.html`.
-2.  **Add Your Logo:** Replace `<img src="##" alt="Logo">` with the path to your actual logo file.
-3.  **Styling:** Since this is a raw HTML structure, you will need to link a CSS file to handle the layout (e.g., using Flexbox or Grid for the `.services-panel`).
-4.  **Open in Browser:** Double-click `index.html` to view your landing page.
+## License
 
----
-
-## ## Component Breakdown
-
-| Section | Class/ID | Description |
-| :--- | :--- | :--- |
-| **Navigation** | `.nav-links` | Contains the `<ul>` menu and the Login button. |
-| **Hero** | `.hero-section` | The main "Welcome" area of the site. |
-| **Services** | `.services-panel` | A container for `.card` and `.alt-card` elements. |
-| **Contact** | `form` | Standard input form with `required` validation attributes. |
-
----
-
-## ## License
 This project is open-source and free to use for personal or commercial projects.
+
+---
+
+Part of my portfolio: [jauntegarciaza.github.io](https://jauntegarciaza.github.io/)
